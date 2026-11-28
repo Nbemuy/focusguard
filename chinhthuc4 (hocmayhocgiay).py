@@ -2,6 +2,20 @@
 
 Run: py chinhthuc4.py. Only Python's standard library is required on Windows.
 """
+from __future__ import annotations
+
+# ==========================================
+# PHẦN 1: IMPORT CÁC THƯ VIỆN CẦN THIẾT
+# ==========================================
+import csv
+import ctypes
+from ctypes import wintypes
+import json
+import math
+import os
+from pathlib import Path
+import re
+import sys
 import tempfile
 import threading
 import time
@@ -15,6 +29,10 @@ from tkinter import ttk, messagebox, filedialog
 # ==========================================
 BG = "#101827"
 CARD = "#1c293c"
+FIELD = "#111e30"
+TEXT = "#eef4ff"
+MUTED = "#a9b9cf"
+BLUE = "#6fbdff"
 GREEN = "#57d6ac"
 AMBER = "#ffd080"
 RED = "#ff969b"
